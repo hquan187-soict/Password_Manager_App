@@ -72,8 +72,3 @@ Nếu muốn đọc phần Autofill, bạn có thể bắt đầu từ [Password
 - Mỗi người dùng thường có một kho trên thiết bị. Ứng dụng mã hóa trường mật khẩu bằng AES-GCM trước khi lưu vào Room. Tên mục, tên đăng nhập, tên miền và ghi chú vẫn được lưu dưới dạng văn bản.
 - Khi bạn nhập mật khẩu cho một mục và dừng khoảng nửa giây, ứng dụng gửi 5 ký tự đầu của mã băm SHA-1 đến Pwned Passwords để kiểm tra rò rỉ. Phần còn lại được đối chiếu trên máy. Tính năng này cần Internet.
 - Trong **Cài đặt**, bạn có thể đặt thời gian tự khóa, bật mở khóa bằng vân tay trên thiết bị hỗ trợ. Để xuất bản sao lưu có mã hóa, vào **Bảo mật → Sao lưu / Phục hồi**. Ứng dụng không tự đồng bộ kho giữa các thiết bị.
-
----
-
-**Trương Hoàng Quân** · IT3931 – Project 2 · Học kỳ 2025.2<br>
-Giảng viên hướng dẫn · PGS.TS. Ngô Quỳnh Thu
