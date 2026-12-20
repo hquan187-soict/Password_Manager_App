@@ -1,0 +1,270 @@
+<resources>
+    <string name="app_name">Password Manager</string>
+    <string name="app_tagline">Bảo vệ mật khẩu của bạn một cách an toàn</string>
+
+    <!-- Search -->
+    <string name="search_hint">Tìm kiếm theo tên hoặc username…</string>
+
+    <!-- Login / Register -->
+    <string name="login_subtitle">Đăng nhập để tiếp tục</string>
+    <string name="register_subtitle">Tạo tài khoản mới</string>
+    <string name="login_action">Đăng nhập</string>
+    <string name="register_action">Đăng ký</string>
+    <string name="toggle_to_register">Chưa có tài khoản? Đăng ký</string>
+    <string name="toggle_to_login">Đã có tài khoản? Đăng nhập</string>
+    <string name="hint_username">Tên đăng nhập</string>
+    <string name="hint_password">Mật khẩu</string>
+    <string name="hint_confirm_password">Xác nhận mật khẩu</string>
+
+    <!-- Biometric login -->
+    <string name="login_with_biometric">Đăng nhập bằng vân tay</string>
+
+    <!-- Security question / Forgot password -->
+    <string name="forgot_password">Quên mật khẩu?</string>
+    <string name="hint_security_question">Câu hỏi bảo mật</string>
+    <string name="hint_security_answer">Câu trả lời bí mật</string>
+    <string name="forgot_password_title">Khôi phục mật khẩu</string>
+    <string name="forgot_password_subtitle">Trả lời câu hỏi bảo mật để đặt lại mật khẩu</string>
+    <string name="forgot_continue">Tiếp tục</string>
+    <string name="forgot_reset_action">Đặt lại mật khẩu</string>
+    <string name="forgot_no_security_question">Tài khoản này chưa thiết lập câu hỏi bảo mật. Vui lòng liên hệ admin để được hỗ trợ.</string>
+    <string name="forgot_wrong_answer">Câu trả lời không đúng</string>
+    <string name="forgot_user_not_found">Tài khoản không tồn tại</string>
+    <string name="forgot_success">Đặt lại mật khẩu thành công! Vui lòng đăng nhập lại.</string>
+    <string name="hint_new_password">Mật khẩu mới</string>
+    <string name="hint_confirm_new_password">Xác nhận mật khẩu mới</string>
+    <string name="security_question_required">Vui lòng chọn câu hỏi bảo mật và nhập câu trả lời</string>
+    <string-array name="security_questions">
+        <item>Tên thú cưng đầu tiên của bạn là gì?</item>
+        <item>Bạn sinh ra ở thành phố nào?</item>
+        <item>Tên trường tiểu học của bạn là gì?</item>
+        <item>Tên đệm của mẹ bạn là gì?</item>
+        <item>Món ăn yêu thích của bạn là gì?</item>
+    </string-array>
+
+    <!-- Lock screen -->
+    <string name="lock_subtitle">Xác thực để truy cập</string>
+    <string name="lock_biometric_hint">Chạm vào cảm biến vân tay</string>
+    <string name="lock_use_password">Dùng Master Password</string>
+    <string name="lock_use_passkey">Dùng Passkey</string>
+    <string name="lock_unlock">Mở khóa</string>
+    <string name="lock_password_hint">Master Password</string>
+    <string name="lock_passkey_hint">Passkey (6 số)</string>
+    <string name="lock_logout">Đăng xuất &amp; Đổi tài khoản</string>
+
+    <!-- Passkey settings -->
+    <string name="settings_passkey">Passkey mở khóa (6 số)</string>
+    <string name="settings_passkey_desc">Mở khóa app nhanh bằng 6 chữ số thay cho Master Password</string>
+    <string name="passkey_status_set">Đã bật</string>
+    <string name="passkey_status_unset">Chưa đặt</string>
+    <string name="passkey_set">Đặt passkey</string>
+    <string name="passkey_change">Đổi passkey</string>
+    <string name="passkey_remove">Tắt passkey</string>
+    <string name="hint_passkey">Passkey mới (6 số)</string>
+    <string name="hint_confirm_passkey">Nhập lại passkey</string>
+    <string name="passkey_error_length">Passkey phải gồm đúng 6 chữ số</string>
+    <string name="passkey_error_match">Passkey nhập lại không khớp</string>
+    <string name="passkey_saved">Đã bật passkey mở khóa</string>
+    <string name="passkey_removed">Đã tắt passkey</string>
+
+    <!-- Main screen -->
+    <string name="greeting_format">Xin chào, %s</string>
+    <string name="empty_title">Kho mật khẩu trống</string>
+    <string name="empty_subtitle">Nhấn nút + để lưu mật khẩu đầu tiên</string>
+    <string name="category_all">Tất cả</string>
+    <string name="label_default">Mặc định</string>
+    <string name="label_social">Mạng xã hội</string>
+    <string name="label_work">Công việc</string>
+    <string name="label_shopping">Mua sắm</string>
+    <string name="label_education">Học tập</string>
+    <string name="label_other">Khác</string>
+    <string name="hint_label">Nhãn (tuỳ chọn)</string>
+    <string name="search_no_results">Không tìm thấy kết quả</string>
+    <string name="add_password_content_description">Thêm mật khẩu mới</string>
+
+    <!-- Password item -->
+    <string name="copy_password_content_description">Sao chép mật khẩu</string>
+    <string name="edit_content_description">Chỉnh sửa</string>
+
+    <!-- Add/Edit password -->
+    <string name="add_password_title">Thêm mật khẩu</string>
+    <string name="edit_password_title">Chỉnh sửa mật khẩu</string>
+    <string name="section_basic_info">Thông tin cơ bản</string>
+    <string name="section_autofill">Cấu hình Autofill</string>
+    <string name="section_notes">Ghi chú</string>
+    <string name="hint_account_name">Tên tài khoản *</string>
+    <string name="hint_username_email">Username / Email *</string>
+    <string name="hint_password_required">Mật khẩu *</string>
+    <string name="hint_notes">Ghi chú (tuỳ chọn)</string>
+    <string name="save">Lưu</string>
+    <string name="password_tip">Mật khẩu càng dài và đa dạng ký tự càng an toàn</string>
+
+    <!-- Password generator -->
+    <string name="generate_password">Tạo mật khẩu</string>
+    <string name="use_this_password">Dùng mật khẩu này</string>
+    <string name="regenerate">Tạo lại</string>
+    <string name="copy">Sao chép</string>
+    <string name="password_copied">Đã sao chép mật khẩu</string>
+    <string name="length_label">Độ dài: %d ký tự</string>
+    <string name="include_uppercase">Chữ hoa (A–Z)</string>
+    <string name="include_lowercase">Chữ thường (a–z)</string>
+    <string name="include_digits">Số (0–9)</string>
+    <string name="include_special">Ký tự đặc biệt (!@#…)</string>
+    <string name="select_one_type">Chọn ít nhất một loại ký tự</string>
+    <string name="length_too_short">Độ dài tối thiểu phải bằng %d ký tự</string>
+    <string name="generated_password_hint">Mật khẩu được tạo</string>
+
+    <!-- Backup -->
+    <string name="backup_cross_account_warning">File này được tạo bởi tài khoản \'%s\'. Tài khoản hiện tại có khóa mã hóa khác — các mật khẩu sẽ KHÔNG giải mã được sau khi nhập.</string>
+
+    <!-- Autofill -->
+    <string name="autofill_auth_title">Xác thực để tự động điền</string>
+    <string name="autofill_auth_subtitle">Sử dụng vân tay hoặc PIN để điền thông tin đăng nhập</string>
+    <string name="autofill_select_account">Chọn tài khoản để điền</string>
+    <string name="autofill_decrypt_error">Không thể giải mã mật khẩu. Vui lòng mở ứng dụng và đăng nhập lại.</string>
+    <string name="autofill_no_screen_lock">Vui lòng cài khóa màn hình trong Cài đặt của máy để sử dụng tính năng Autofill</string>
+    <string name="hint_domain">Domain (tuỳ chọn, vd: google.com)</string>
+    <string name="hint_package_name">Package name (cho app native, vd: com.example.quizzapp)</string>
+    <string name="pick_app">Chọn ứng dụng</string>
+    <string name="pick_app_title">Chọn ứng dụng đã cài</string>
+    <string name="pick_app_search_hint">Tìm ứng dụng…</string>
+
+    <!-- Password strength -->
+    <string name="strength_weak">Yếu</string>
+    <string name="strength_medium">Trung bình</string>
+    <string name="strength_strong">Mạnh</string>
+    <string name="strength_label">Độ mạnh:</string>
+
+    <!-- Breach check -->
+    <string name="breach_checking">Kiểm tra rò rỉ dữ liệu…</string>
+    <string name="breach_safe">Mật khẩu chưa bị rò rỉ trong các vụ vi phạm đã biết</string>
+    <string name="breach_compromised">Mật khẩu này đã xuất hiện trong %d vụ rò rỉ dữ liệu!</string>
+    <string name="breach_error">Không thể kiểm tra trạng thái rò rỉ</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Cài đặt</string>
+    <string name="settings_account">Tài khoản</string>
+    <string name="settings_username_label">Tên đăng nhập</string>
+    <string name="settings_role_label">Vai trò</string>
+    <string name="settings_security">Bảo mật</string>
+    <string name="settings_auto_lock">Tự động khóa</string>
+    <string name="settings_appearance">Giao diện</string>
+    <string name="settings_theme">Chủ đề</string>
+    <string name="settings_theme_system">Theo hệ thống</string>
+    <string name="settings_theme_light">Sáng</string>
+    <string name="settings_theme_dark">Tối</string>
+    <string name="settings_about">Giới thiệu</string>
+    <string name="settings_version_format">Phiên bản %s</string>
+
+    <!-- Clipboard settings -->
+    <string name="settings_clipboard">Tự động xóa clipboard</string>
+    <string name="settings_clipboard_desc">Thời gian tự động xóa mật khẩu đã sao chép</string>
+    <string name="clipboard_15s">Sau 15 giây</string>
+    <string name="clipboard_30s">Sau 30 giây</string>
+    <string name="clipboard_60s">Sau 60 giây</string>
+    <string name="clipboard_never">Không tự xóa</string>
+
+    <!-- Account & Security settings -->
+    <string name="settings_account_security">Tài khoản &amp; Bảo mật</string>
+    <string name="settings_change_password">Đổi mật khẩu chính</string>
+    <string name="settings_change_security_question">Đổi câu hỏi bảo mật</string>
+    <string name="hint_current_password">Mật khẩu hiện tại</string>
+    <string name="change_password_success">Đã đổi mật khẩu thành công</string>
+    <string name="change_password_wrong_current">Mật khẩu hiện tại không đúng</string>
+    <string name="change_security_question_success">Đã cập nhật câu hỏi bảo mật</string>
+    <string name="settings_biometric">Xác thực vân tay</string>
+    <string name="biometric_status_enabled">Đã bật</string>
+    <string name="biometric_status_disabled">Chưa bật</string>
+    <string name="biometric_status_unavailable">Thiết bị không hỗ trợ</string>
+    <string name="biometric_enable">Bật vân tay</string>
+    <string name="biometric_disable">Tắt vân tay</string>
+    <string name="biometric_disabled_success">Đã tắt xác thực vân tay</string>
+
+    <!-- Auto-lock options -->
+    <string name="auto_lock_immediate">Ngay lập tức khi thoát</string>
+    <string name="auto_lock_30s">Sau 30 giây</string>
+    <string name="auto_lock_1min">Sau 1 phút</string>
+    <string name="auto_lock_5min">Sau 5 phút</string>
+
+    <!-- Menu -->
+    <string name="menu_backup">Sao lưu / Phục hồi</string>
+    <string name="menu_settings">Cài đặt</string>
+    <string name="menu_admin_categories">Quản lý danh mục</string>
+    <string name="menu_admin_users">Quản lý User</string>
+    <string name="menu_admin_report">Báo cáo bảo mật</string>
+    <string name="menu_admin_config">Cấu hình ứng dụng</string>
+    <string name="menu_logout">Đăng xuất</string>
+
+    <!-- Security report -->
+    <string name="report_tab_weak">Mật khẩu yếu</string>
+    <string name="report_tab_duplicate">Trùng lặp</string>
+    <string name="report_tab_old">Lâu chưa đổi</string>
+    <string name="report_tab_overview">Tổng quan</string>
+    <string name="report_no_weak">Không có mật khẩu yếu — Tuyệt vời!</string>
+    <string name="report_no_duplicate">Không có mật khẩu trùng lặp</string>
+    <string name="report_no_old">Tất cả mật khẩu đều được cập nhật gần đây</string>
+    <string name="report_no_data">Không có dữ liệu</string>
+
+    <!-- Admin -->
+    <string name="admin_badge">Admin</string>
+    <string name="user_badge">User</string>
+
+    <!-- Accessibility -->
+    <string name="password_icon_desc">Biểu tượng mật khẩu</string>
+    <string name="navigate_back">Quay lại</string>
+
+    <!-- FAB & empty state CTA -->
+    <string name="fab_add">Thêm</string>
+    <string name="empty_cta">Thêm mật khẩu đầu tiên</string>
+
+    <!-- Swipe to delete -->
+    <string name="undo">Hoàn tác</string>
+    <string name="deleted_format">Đã xóa "%s"</string>
+    <string name="copied_format">Đã sao chép "%s"</string>
+    <string name="copied_autoclear_format">Đã sao chép "%1$s" · tự xóa sau %2$d giây</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_vault">Kho mật khẩu</string>
+    <string name="nav_security">Bảo mật</string>
+    <string name="nav_settings">Cài đặt</string>
+    <string name="nav_admin">Quản trị</string>
+
+    <!-- Hub cards -->
+    <string name="hub_security_title">Trung tâm bảo mật</string>
+    <string name="hub_security_report_desc">Kiểm tra mật khẩu yếu, trùng lặp và rò rỉ</string>
+    <string name="hub_backup_desc">Sao lưu và phục hồi dữ liệu mã hóa</string>
+    <string name="hub_settings_desc">Tự động khóa, sinh trắc học, clipboard</string>
+    <string name="hub_admin_title">Quản lý hệ thống</string>
+    <string name="hub_admin_users_desc">Thêm, sửa, phân quyền tài khoản</string>
+    <string name="hub_admin_categories_desc">Quản lý nhãn phân loại mật khẩu</string>
+    <string name="hub_admin_config_desc">Chính sách bảo mật toàn ứng dụng</string>
+
+    <!-- Profile (UI-only) -->
+    <string name="profile_title">Trang cá nhân</string>
+    <string name="profile_change_avatar">Thay đổi ảnh đại diện</string>
+    <string name="profile_full_name">Họ và tên</string>
+    <string name="profile_email">Email liên kết</string>
+    <string name="profile_role">Chức vụ</string>
+    <string name="profile_avatar_desc">Ảnh đại diện</string>
+    <string name="profile_username_label">Tên đăng nhập</string>
+    <string name="profile_edit_display_name">Đổi tên hiển thị</string>
+    <string name="profile_display_name_hint">Nhập tên hiển thị</string>
+    <string name="profile_display_name_saved">Đã cập nhật tên hiển thị</string>
+    <string name="profile_avatar_color_title">Chọn màu đại diện</string>
+    <string name="profile_avatar_color_saved">Đã cập nhật màu đại diện</string>
+
+    <!-- Favorite -->
+    <string name="favorite_pinned">Đã ghim</string>
+    <string name="favorite_unpinned">Đã bỏ ghim</string>
+    <string name="favorite_toggle_desc">Ghim mật khẩu yêu thích</string>
+
+    <!-- Admin Dashboard -->
+    <string name="dashboard_total_users">Tổng số User</string>
+    <string name="dashboard_total_passwords">Tổng số mật khẩu</string>
+    <string name="dashboard_weak_passwords">Mật khẩu yếu</string>
+    <string name="dashboard_duplicate_passwords">Mật khẩu trùng</string>
+
+    <!-- Password Expiry -->
+    <string name="expiry_warning_format">Mật khẩu đã %d ngày chưa đổi</string>
+    <string name="expiry_warning_desc">Cảnh báo mật khẩu lâu chưa đổi</string>
+</resources>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_vault"
+        android:icon="@drawable/ic_vault"
+        android:title="@string/nav_vault" />
+
+    <item
+        android:id="@+id/nav_security"
+        android:icon="@drawable/ic_shield_check"
+        android:title="@string/nav_security" />
+
+    <item
+        android:id="@+id/nav_settings"
+        android:icon="@drawable/ic_settings_gear"
+        android:title="@string/nav_settings" />
+
+    <item
+        android:id="@+id/nav_admin"
+        android:icon="@drawable/ic_admin_shield"
+        android:title="@string/nav_admin" />
+
+</menu>

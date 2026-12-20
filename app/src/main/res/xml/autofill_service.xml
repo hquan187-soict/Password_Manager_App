@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<autofill-service
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:settingsActivity="com.example.password_manager_app.ui.SettingsActivity">
+    <compatibility-package
+        android:name="com.android.chrome"
+        android:maxLongVersionCode="1000000000000" />
+    <compatibility-package
+        android:name="org.mozilla.firefox"
+        android:maxLongVersionCode="1000000000000" />
+    <compatibility-package
+        android:name="com.brave.browser"
+        android:maxLongVersionCode="1000000000000" />
+    <compatibility-package
+        android:name="com.sec.android.app.sbrowser"
+        android:maxLongVersionCode="1000000000000" />
+</autofill-service>

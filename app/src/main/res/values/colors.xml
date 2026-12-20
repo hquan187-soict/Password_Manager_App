@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Brand Colors - Light (Deep Slate Blue seed #445E91) -->
+    <color name="md_theme_light_primary">#445E91</color>
+    <color name="md_theme_light_onPrimary">#FFFFFF</color>
+    <color name="md_theme_light_primaryContainer">#D8E2FF</color>
+    <color name="md_theme_light_onPrimaryContainer">#001A41</color>
+    <color name="md_theme_light_secondary">#575E71</color>
+    <color name="md_theme_light_onSecondary">#FFFFFF</color>
+    <color name="md_theme_light_secondaryContainer">#DBE2F9</color>
+    <color name="md_theme_light_onSecondaryContainer">#141B2C</color>
+    <color name="md_theme_light_tertiary">#0D652D</color>
+    <color name="md_theme_light_onTertiary">#FFFFFF</color>
+    <color name="md_theme_light_tertiaryContainer">#C4EED0</color>
+    <color name="md_theme_light_onTertiaryContainer">#002106</color>
+    <color name="md_theme_light_error">#BA1A1A</color>
+    <color name="md_theme_light_onError">#FFFFFF</color>
+    <color name="md_theme_light_errorContainer">#FFDAD6</color>
+    <color name="md_theme_light_onErrorContainer">#410002</color>
+    <color name="md_theme_light_background">#F9F9FF</color>
+    <color name="md_theme_light_onBackground">#1A1B20</color>
+    <color name="md_theme_light_surface">#F9F9FF</color>
+    <color name="md_theme_light_onSurface">#1A1B20</color>
+    <color name="md_theme_light_surfaceVariant">#E1E2EC</color>
+    <color name="md_theme_light_onSurfaceVariant">#44464F</color>
+    <color name="md_theme_light_outline">#74777F</color>
+    <color name="md_theme_light_outlineVariant">#C4C6D0</color>
+    <color name="md_theme_light_inverseSurface">#2F3036</color>
+    <color name="md_theme_light_inverseOnSurface">#F0F0F7</color>
+    <color name="md_theme_light_inversePrimary">#ADC6FF</color>
+    <color name="md_theme_light_surfaceTint">#445E91</color>
+
+    <!-- Brand Colors - Dark (Deep Slate Blue seed #445E91) -->
+    <color name="md_theme_dark_primary">#ADC6FF</color>
+    <color name="md_theme_dark_onPrimary">#102F60</color>
+    <color name="md_theme_dark_primaryContainer">#2B4678</color>
+    <color name="md_theme_dark_onPrimaryContainer">#D8E2FF</color>
+    <color name="md_theme_dark_secondary">#BFC6DC</color>
+    <color name="md_theme_dark_onSecondary">#293041</color>
+    <color name="md_theme_dark_secondaryContainer">#3F4759</color>
+    <color name="md_theme_dark_onSecondaryContainer">#DBE2F9</color>
+    <color name="md_theme_dark_tertiary">#6DD58C</color>
+    <color name="md_theme_dark_onTertiary">#003919</color>
+    <color name="md_theme_dark_tertiaryContainer">#005226</color>
+    <color name="md_theme_dark_onTertiaryContainer">#C4EED0</color>
+    <color name="md_theme_dark_error">#FFB4AB</color>
+    <color name="md_theme_dark_onError">#690005</color>
+    <color name="md_theme_dark_errorContainer">#93000A</color>
+    <color name="md_theme_dark_onErrorContainer">#FFDAD6</color>
+    <color name="md_theme_dark_background">#111318</color>
+    <color name="md_theme_dark_onBackground">#E2E2E9</color>
+    <color name="md_theme_dark_surface">#111318</color>
+    <color name="md_theme_dark_onSurface">#E2E2E9</color>
+    <color name="md_theme_dark_surfaceVariant">#44464F</color>
+    <color name="md_theme_dark_onSurfaceVariant">#C4C6D0</color>
+    <color name="md_theme_dark_outline">#8E9099</color>
+    <color name="md_theme_dark_outlineVariant">#44464F</color>
+    <color name="md_theme_dark_inverseSurface">#E2E2E9</color>
+    <color name="md_theme_dark_inverseOnSurface">#2F3036</color>
+    <color name="md_theme_dark_inversePrimary">#445E91</color>
+    <color name="md_theme_dark_surfaceTint">#ADC6FF</color>
+
+    <!-- Semantic Colors (theme-aware via theme attrs, but kept for programmatic use) -->
+    <color name="strength_weak">#D93025</color>
+    <color name="strength_medium">#F9AB00</color>
+    <color name="strength_strong">#1E8E3E</color>
+    <color name="strength_track">#E0E0E0</color>
+    <color name="breach_safe">#1E8E3E</color>
+    <color name="breach_compromised">#D93025</color>
+    <color name="breach_error">#9E9E9E</color>
+
+    <!-- Strength indicator background tints -->
+    <color name="strength_weak_bg">#FFFCE8E6</color>
+    <color name="strength_medium_bg">#FFFEF7E0</color>
+    <color name="strength_strong_bg">#FFE6F4EA</color>
+    <color name="breach_safe_bg">#FFE6F4EA</color>
+    <color name="breach_compromised_bg">#FFFCE8E6</color>
+
+    <!-- Avatar palette -->
+    <color name="avatar_1">#445E91</color>
+    <color name="avatar_2">#E8710A</color>
+    <color name="avatar_3">#0D652D</color>
+    <color name="avatar_4">#9334E6</color>
+    <color name="avatar_5">#D93025</color>
+    <color name="avatar_6">#185ABC</color>
+    <color name="avatar_7">#B06000</color>
+    <color name="avatar_8">#137333</color>
+
+    <!-- Danger zone -->
+    <color name="danger">#D93025</color>
+    <color name="danger_container">#FCE8E6</color>
+
+    <!-- Color-coded category labels (Material 3 pastel) -->
+    <color name="label_default_bg">#F1F3F4</color>
+    <color name="label_default_text">#444746</color>
+    <color name="label_social_bg">#D8E6FF</color>
+    <color name="label_social_text">#1B4280</color>
+    <color name="label_work_bg">#E2DFFF</color>
+    <color name="label_work_text">#3F3D91</color>
+    <color name="label_shopping_bg">#FFE0CC</color>
+    <color name="label_shopping_text">#8B4A12</color>
+    <color name="label_study_bg">#D9F2DD</color>
+    <color name="label_study_text">#1E6B33</color>
+    <color name="label_other_bg">#FFD9E3</color>
+    <color name="label_other_text">#99405B</color>
+
+    <!-- "Generate password" chip (pastel green) -->
+    <color name="generate_chip_bg">#D9F2DD</color>
+    <color name="generate_chip_text">#1E6B33</color>
+
+    <!-- Lock screen fingerprint accent -->
+    <color name="fingerprint_accent">#2D7FF9</color>
+    <color name="fingerprint_accent_bg">#E3EDFF</color>
+</resources>

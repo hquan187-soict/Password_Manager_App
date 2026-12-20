@@ -1,0 +1,42 @@
+# Android Studio, Gradle and local SDK
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+.gradle/
+.kotlin/
+local.properties
+.externalNativeBuild/
+.cxx/
+captures/
+
+# Build outputs
+build/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+*.log
+
+# Signing, credentials and local data
+keystore/
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+keystore.properties
+secrets.properties
+google-services.json
+.env
+.env.*
+*.db
+*.db-shm
+*.db-wal
+
+# OS files
+.DS_Store
+.AppleDouble
+Thumbs.db

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark-mode variants: muted dark containers + light pastel text,
+         per Material 3 dark theme tone mapping. Names mirror values/colors.xml. -->
+
+    <!-- Color-coded category labels -->
+    <color name="label_default_bg">#2F3033</color>
+    <color name="label_default_text">#C7C7CC</color>
+    <color name="label_social_bg">#25395B</color>
+    <color name="label_social_text">#A9C7FF</color>
+    <color name="label_work_bg">#34325E</color>
+    <color name="label_work_text">#C5C0FF</color>
+    <color name="label_shopping_bg">#4A3220</color>
+    <color name="label_shopping_text">#FFB783</color>
+    <color name="label_study_bg">#1F3D27</color>
+    <color name="label_study_text">#8FD9A0</color>
+    <color name="label_other_bg">#4A2C36</color>
+    <color name="label_other_text">#FFB1C8</color>
+
+    <!-- "Generate password" chip -->
+    <color name="generate_chip_bg">#1F3D27</color>
+    <color name="generate_chip_text">#8FD9A0</color>
+
+    <!-- Lock screen fingerprint accent -->
+    <color name="fingerprint_accent">#7FB0FF</color>
+    <color name="fingerprint_accent_bg">#1C2B45</color>
+</resources>
